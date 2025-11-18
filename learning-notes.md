@@ -133,6 +133,10 @@ git log --oneline           # Review recent commits
 |        |                |                   |
 
 ---
-
+### Day 3 - Practice Session
+- ✅ Created learning notes document
+- ✅ Made multiple commits
+- ✅ Practiced add-commit-push workflow
+- ✅ Verified changes on GitHub
 **Last Updated:** November 18, 2025
 **Next Goal:** Learn about branching and pull requests
