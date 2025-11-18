@@ -140,3 +140,5 @@ git log --oneline           # Review recent commits
 - ✅ Verified changes on GitHub
 **Last Updated:** November 18, 2025
 **Next Goal:** Learn about branching and pull requests
+
+# 🎯 Best Practices I've Learned
